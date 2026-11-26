@@ -1,0 +1,5 @@
+Restaurante Los Cazadores · Prototipo 3
+Abre index.html en tu navegador. Conserva styles.css, script.js y assets/ en la misma carpeta.
+Para publicar: sube todos los archivos del proyecto a tu alojamiento.
+Pendiente: confirmar horario, precios individuales y servicio a domicilio, nombres y presentación de los platos, y derechos de uso de las fotos de terceros.
+La galería incluye fotografías originales y diez reinterpretaciones asistidas por IA a partir de las fotos facilitadas. Revisar fidelidad con el restaurante antes de publicar. Se han recortado los dos carteles con texto incorrecto.

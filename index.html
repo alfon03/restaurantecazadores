@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <meta content="Restaurante Los Cazadores, cocina tradicional en Cantillana, Sevilla." name="description" />
+    <title>Los Cazadores · Puerta de la Sierra Norte</title>
+    <link href="styles.css" rel="stylesheet" />
+    <link href="assets/favicon.svg" rel="icon" type="image/svg+xml" />
+    <meta content="#142f27" name="theme-color" />
+</head>
+
+<body>
+    <div class="top">Cantillana · Sevilla   /   Puerta de la Sierra Norte desde 1993</div>
+    <header class="nav"><a class="brand" href="#inicio"><img alt=""
+                src="assets/ciervo.svg" /><span><strong>CAZADORES</strong><small>RESTAURANTE · DESDE
+                    1993</small></span></a>
+        <nav class="links" id="navlinks"><a href="#inicio">Inicio</a><a href="#carta">Nuestra carta</a><a
+                href="#nosotros">Nosotros</a><a href="#galeria">Galería</a><a href="#contacto">Contacto</a></nav><a
+            class="btn" href="#contacto">Reservas ↗</a><button aria-expanded="false" aria-label="Abrir menú"
+            class="hamb">☰</button>
+    </header>
+    <main id="inicio">
+        <section class="hero">
+            <div class="hero-copy"><span class="eyebrow">CANTILLANA · PUERTA DE LA SIERRA NORTE</span>
+                <h1>Sabores de<br /><em>nuestra tierra.</em></h1>
+                <p>Tapas, guisos y especialidades de la Sierra Norte. Cocina con raíces, para disfrutar sin prisas.</p>
+                <div class="hero-actions"><a class="btn" href="#carta">Descubrir la carta ↗</a><a class="btn outline"
+                        href="tel:+34661247179">Reservar mesa</a></div>
+            </div>
+            <div class="hero-photo"><img alt="Carne a la brasa con patatas, pimientos y ensalada" fetchpriority="high"
+                    id="hero-img" src="assets/brasa.webp" />
+                <div class="hero-cap" id="hero-cap">01 / A la brasa · Carnes de la casa</div>
+                <div class="hero-controls"><button aria-label="Foto anterior" id="prev">‹</button><button
+                        aria-label="Foto siguiente" id="next">›</button></div>
+            </div>
+        </section>
+        <div class="heritage"><span class="heritage-rule"></span><span>Cantillana <i>·</i> Sevilla <i>·</i> Desde
+                1993</span><span class="heritage-rule"></span></div>
+        <section class="section wrap">
+            <div class="heading"><span class="eyebrow">De nuestra cocina a tu mesa</span>
+                <h2>Platos para volver.</h2>
+                <p>Tapas, especialidades de la casa y el sabor de siempre. Descubre algunos de nuestros platos.</p>
+            </div>
+            <div class="featured">
+                <article class="food-card">
+                    <div class="photo"><img alt="Calderetas de caza" decoding="async" loading="lazy"
+                            src="assets/caldereta.webp" /></div><span class="tag">Especialidades de la casa</span>
+                    <h3>Calderetas de caza</h3>
+                    <p>Guisos con el sabor de nuestra tierra.</p>
+                </article>
+                <article class="food-card">
+                    <div class="photo"><img alt="Carnes a la brasa" decoding="async" loading="lazy"
+                            src="assets/brasa.webp" /></div><span class="tag">A la brasa</span>
+                    <h3>Carnes a la brasa</h3>
+                    <p>Consulta nuestras sugerencias.</p>
+                </article>
+                <article class="food-card">
+                    <div class="photo"><img alt="Chipirón a la plancha" decoding="async" loading="lazy"
+                            src="assets/chipirones-nuevo.webp" /></div><span class="tag">De la mar</span>
+                    <h3>Chipirón a la plancha</h3>
+                    <p>Con ensalada y salsa verde.</p>
+                </article>
+                <article class="food-card">
+                    <div class="photo"><img alt="Croquetas" decoding="async" loading="lazy"
+                            src="assets/croquetas-nuevas.webp" /></div><span class="tag">Para compartir</span>
+                    <h3>Croquetas</h3>
+                    <p>Un clásico de nuestra carta.</p>
+                </article>
+            </div>
+            <div class="center"><a class="btn outline" href="#carta">Descubrir la carta ↗</a></div>
+        </section>
+        <section id="carta">
+            <div class="banner">
+                <div class="banner-inner"><span class="eyebrow">El sabor de lo nuestro</span>
+                    <h2>Nuestra carta</h2>
+                    <p>De las tapas de siempre a nuestras especialidades de caza.</p>
+                </div>
+            </div>
+            <div class="menu-panel">
+                <div aria-label="Filtrar carta" class="tabs"><button class="active" data-filter="all">Toda la
+                        carta</button><button data-filter="0">Tapas frías</button><button data-filter="1">Especialidades
+                        de la casa</button><button data-filter="2">De la mar</button><button
+                        data-filter="3">Montaditos</button><button data-filter="4">Hamburguesas</button><button
+                        data-filter="5">Para compartir y más</button></div>
+                <div class="menu-grid">
+                    <article class="menu-group" data-category="0">
+                        <h3>Tapas frías</h3>
+                        <div class="dish">Ensaladilla</div>
+                        <div class="dish">Huevas con mayonesa</div>
+                        <div class="dish">Patatas alioli</div>
+                        <div class="dish">Aliño de huevas</div>
+                        <div class="dish">Pimiento con melva</div>
+                        <div class="dish">Cóctel de marisco</div>
+                    </article>
+                    <article class="menu-group" data-category="1">
+                        <h3>Especialidades de la casa</h3>
+                        <div class="dish">Caldereta de venao</div>
+                        <div class="dish">Carrillada ibérica en salsa</div>
+                        <div class="dish">Caldereta de jabalí</div>
+                        <div class="dish">Menudo de ternera</div>
+                        <div class="dish">Cola de toro al vino tinto</div>
+                        <div class="dish">Lomo de venado en adobo</div>
+                    </article>
+                    <article class="menu-group" data-category="2">
+                        <h3>De la mar</h3>
+                        <div class="dish">Boquerones en adobo</div>
+                        <div class="dish">Calamares fritos</div>
+                        <div class="dish">Chipirón a la plancha o frito</div>
+                        <div class="dish">Lomo de pez espada</div>
+                        <div class="dish">Cazón en adobo</div>
+                        <div class="dish">Mero a la plancha o frito</div>
+                    </article>
+                    <article class="menu-group" data-category="3">
+                        <h3>Montaditos</h3>
+                        <div class="dish">Pollo</div>
+                        <div class="dish">Pollo y roquefort</div>
+                        <div class="dish">Lomo y jamón</div>
+                        <div class="dish">Gambas con alioli</div>
+                        <div class="dish">Melva con pimiento morrón</div>
+                    </article>
+                    <article class="menu-group" data-category="4">
+                        <h3>Hamburguesas</h3>
+                        <div class="dish">Hamburguesa de pollo</div>
+                        <div class="dish">Hamburguesa de buey</div>
+                        <div class="dish">Hamburguesa de pollo crujiente</div>
+                    </article>
+                    <article class="menu-group" data-category="5">
+                        <h3>Para compartir y más</h3>
+                        <div class="dish">Patatas bravas</div>
+                        <div class="dish">Patatas a la carbonara</div>
+                        <div class="dish">Langostinos al ajillo</div>
+                        <div class="dish">Croquetas de puchero</div>
+                        <div class="dish">Croquetas de espinaca y queso de cabra</div>
+                        <div class="dish">Croquetas de setas y morcilla</div>
+                        <div class="dish">Marmolillo casero</div>
+                        <div class="dish">Liadillo de lomo, jamón y huevo</div>
+                        <div class="dish">Pechuga de pollo <small>Al whisky, roquefort, cazadores o gratén</small></div>
+                        <div class="dish">Solomillo <small>Al whisky, roquefort, cazadores o gratén</small></div>
+                        <div class="dish">Serranito Cazadores</div>
+                    </article>
+                </div>
+                <p class="menu-note">Consulta los precios, alérgenos y disponibilidad con nuestro equipo.</p>
+                <div class="specials">
+                    <div class="left"><span class="eyebrow">Fuera de carta</span>
+                        <h3>Sugerencias de la casa</h3>
+                        <p>Selección de platos y carnes a la brasa, según disponibilidad.</p>
+                        <ul>
+                            <li>Huevas fritas con alioli</li>
+                            <li>Choco frito</li>
+                            <li>Costilla barbacoa</li>
+                            <li>Lomo de bacalao al ajillo</li>
+                            <li>Churrasco ibérico</li>
+                            <li>Presa ibérica</li>
+                            <li>Abanico ibérico</li>
+                        </ul>
+                    </div><img alt="Costillar con patatas y salsa" loading="lazy" src="assets/costillar.webp" />
+                </div>
+            </div>
+        </section>
+        <section class="section wrap" id="nosotros">
+            <div class="story">
+                <div class="story-photos"><img alt="Interior de Cazadores y selección de cervezas"
+                        src="assets/cervezas.webp" /><img alt="Montadito de la casa" src="assets/montadito.webp" />
+                </div>
+                <div><span class="eyebrow">Nuestra esencia · Cantillana</span>
+                    <h2>Una parada con <em>historia.</em></h2>
+                    <p>Desde 1993, Cazadores es una puerta a los sabores de la Sierra Norte. Un rincón de Cantillana
+                        donde disfrutar de tapas, guisos tradicionales y una comida en buena compañía.</p>
+                    <p>Desde un desayuno hasta una comida en familia, aquí encontrarás cocina de nuestra tierra y un
+                        ambiente cercano e informal.</p>
+                    <p class="signature">Puerta de la Sierra Norte.</p><a class="btn outline" href="#contacto">Ven a
+                        visitarnos ↗</a>
+                </div>
+            </div>
+        </section>
+        <section class="section wrap" id="galeria" style="padding-top:0">
+            <div class="heading"><span class="eyebrow">A través de nuestros platos</span>
+                <h2>Así sabe Cazadores.</h2>
+                <p>Una pequeña muestra de lo que puedes encontrar en nuestra mesa.</p>
+            </div>
+            <div class="gallery"><button aria-label="Ampliar foto: Carnes a la brasa"><img alt="Carnes a la brasa"
+                        decoding="async" loading="lazy" src="assets/brasa.webp" /></button><button
+                    aria-label="Ampliar foto: Chipirones a la plancha"><img alt="Chipirones a la plancha"
+                        decoding="async" loading="lazy" src="assets/chipirones-nuevo.webp" /></button><button
+                    aria-label="Ampliar foto: Croquetas"><img alt="Croquetas" decoding="async" loading="lazy"
+                        src="assets/croquetas-nuevas.webp" /></button><button
+                    aria-label="Ampliar foto: Caldereta de la casa"><img alt="Caldereta de la casa" decoding="async"
+                        loading="lazy" src="assets/caldereta.webp" /></button><button
+                    aria-label="Ampliar foto: Langostinos al ajillo"><img alt="Langostinos al ajillo" decoding="async"
+                        loading="lazy" src="assets/langostinos.webp" /></button><button
+                    aria-label="Ampliar foto: Costillar"><img alt="Costillar" decoding="async" loading="lazy"
+                        src="assets/costillar.webp" /></button><button
+                    aria-label="Ampliar foto: Fritura de la casa"><img alt="Fritura de la casa" decoding="async"
+                        loading="lazy" src="assets/choco.webp" /></button><button
+                    aria-label="Ampliar foto: Pescado frito"><img alt="Pescado frito" decoding="async" loading="lazy"
+                        src="assets/boquerones.webp" /></button><button
+                    aria-label="Ampliar foto: Caracoles en salsa"><img alt="Caracoles en salsa" decoding="async"
+                        loading="lazy" src="assets/caracoles-nuevo.webp" /></button><button
+                    aria-label="Ampliar foto: Tarta"><img alt="Tarta" decoding="async" loading="lazy"
+                        src="assets/tarta-nueva.webp" /></button><button
+                    aria-label="Ampliar foto: Cóctel de marisco"><img alt="Cóctel de marisco" decoding="async"
+                        loading="lazy" src="assets/coctel.webp" /></button><button
+                    aria-label="Ampliar foto: Montadito de gambas"><img alt="Montadito de gambas" decoding="async"
+                        loading="lazy" src="assets/montadito.webp" /></button><button
+                    aria-label="Ampliar foto: Huevas con alioli"><img alt="Huevas con alioli" decoding="async"
+                        loading="lazy" src="assets/huevas.webp" /></button><button
+                    aria-label="Ampliar foto: Cervezas del restaurante"><img alt="Cervezas del restaurante"
+                        decoding="async" loading="lazy" src="assets/cervezas.webp" /></button><button
+                    aria-label="Ampliar foto: Patatas con salsa"><img alt="Patatas con salsa" decoding="async"
+                        loading="lazy" src="assets/patatas.webp" /></button></div>
+        </section>
+        <section class="section reviews">
+            <div class="wrap">
+                <div class="heading"><span class="eyebrow">Lo que dicen nuestros clientes</span>
+                    <h2>La mejor recompensa.</h2>
+                </div>
+                <div class="quotes">
+                    <article class="quote">
+                        <div aria-hidden="true" class="star">✦</div>
+                        <blockquote>“Las croquetas de setas y morcilla estupendas y la carne de venado espectacular.”
+                        </blockquote><small>Reseña de Google</small>
+                    </article>
+                    <article class="quote">
+                        <div aria-hidden="true" class="star">✦</div>
+                        <blockquote>“Buen sitio para reponer fuerzas, con tapas variadas y generosas y a muy buen
+                            precio.”</blockquote><small>Alfredo Perez Paricio · Google</small>
+                    </article>
+                    <article class="quote">
+                        <div aria-hidden="true" class="star">✦</div>
+                        <blockquote>“Tapa de caracoles muy buena Ambiente tranquilo y buen servicio”</blockquote>
+                        <small>Reseña de Google</small>
+                    </article>
+                </div>
+                <div class="center"><a class="btn outline"
+                        href="https://www.google.com/maps/search/?api=1&amp;query=Restaurante+Los+Cazadores+Plaza+los+Rocios+22+Cantillana+Sevilla"
+                        rel="noopener" target="_blank">Ver restaurante en Google Maps ↗</a></div>
+            </div>
+        </section>
+        <section class="section wrap" id="contacto">
+            <div class="contact">
+                <div><span class="eyebrow">Tu mesa te espera</span>
+                    <h2>Ven a conocernos.</h2>
+                    <h3>Dónde estamos</h3>
+                    <p>Pl. los Rocíos, 22<br />41320 Cantillana, Sevilla</p>
+                    <h3>Horario</h3>
+                    <div class="hours">
+                        <div><span>Martes – jueves</span><b>07:00 – 20:00</b></div>
+                        <div><span>Viernes – sábado</span><b>07:00 – 00:00</b></div>
+                        <div><span>Domingo</span><b>07:00 – 20:00</b></div>
+                        <div><span>Lunes</span><b>Consultar</b></div>
+                    </div>
+                    <h3>Reservas</h3>
+                    <p><a href="tel:+34661247179">661 247 179</a> · <a href="tel:+34661422670">661 422 670</a></p>
+                    <div style="margin-top:24px;display:flex;gap:10px;flex-wrap:wrap"><a class="btn"
+                            href="tel:+34661247179">Llamar y reservar ↗</a><a class="btn outline"
+                            href="https://www.instagram.com/restcazadores/" rel="noopener" target="_blank">Instagram
+                            ↗</a></div>
+                    <p style="font-size:12px;margin-top:14px">Terraza · Para llevar · Acceso para sillas de ruedas ·
+                        Aparcamiento gratuito</p>
+                </div>
+                <div class="mapcard">
+                    <div><svg viewbox="0 0 48 48">
+                            <path d="M24 43S8 27 8 18a16 16 0 1 1 32 0c0 9-16 25-16 25Z"></path>
+                            <circle cx="24" cy="18" r="5"></circle>
+                        </svg><span class="eyebrow" style="color:#d7c6a5">En el corazón de Cantillana</span>
+                        <h3 style="font-size:38px">Restaurante<br />Los Cazadores</h3>
+                        <p>Plaza los Rocíos, 22<br />Cantillana, Sevilla</p><a class="btn"
+                            href="https://www.google.com/maps/search/?api=1&amp;query=Restaurante+Los+Cazadores+Plaza+los+Rocios+22+Cantillana+Sevilla"
+                            rel="noopener" target="_blank">Cómo llegar ↗</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-main">
+            <div><img alt="" class="footer-mark" src="assets/ciervo.svg" />
+                <h3>CAZADORES</h3>
+                <p style="font-style:italic;color:#d7c6a5">Puerta de la Sierra Norte</p>
+                <p>Desde 1993 · Cantillana, Sevilla</p>
+            </div>
+            <div><span class="eyebrow">Explora</span><a href="#carta">Nuestra carta</a><br /><a href="#nosotros">Nuestra
+                    historia</a><br /><a href="#galeria">Galería</a></div>
+            <div><span class="eyebrow">Contacto</span><a href="tel:+34661247179">661 247 179</a><br /><a
+                    href="tel:+34661422670">661 422 670</a><br /><a href="https://www.instagram.com/restcazadores/"
+                    rel="noopener" target="_blank">@restcazadores</a></div>
+        </div>
+        <div class="footline"><span>Restaurante Los Cazadores</span><span>Cantillana · Sevilla</span></div>
+    </footer><a aria-label="Llamar para reservar" class="float" href="tel:+34661247179"><svg viewbox="0 0 24 24">
+            <path
+                d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7l.5 2.8a2 2 0 0 1-.6 2.1L7.7 9.9a16 16 0 0 0 6.4 6.4l1.3-1.3a2 2 0 0 1 2.1-.6l2.8.5a2 2 0 0 1 1.7 2Z">
+            </path>
+        </svg></a>
+    <div aria-label="Foto ampliada" aria-modal="true" class="lightbox" role="dialog"><button
+            aria-label="Cerrar foto">×</button><img alt="" /></div>
+    <script defer="" src="script.js"></script>
+</body>
+
+</html>
