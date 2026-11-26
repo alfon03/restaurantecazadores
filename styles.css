@@ -87,7 +87,7 @@ h3{font-size:29px;letter-spacing:-.025em}
 .gallery button{padding:0;border:0;background:none;overflow:hidden;position:relative}
 .gallery img{aspect-ratio:1/1;transition:transform .4s}
 .gallery button:hover img{transform:scale(1.06)}
-.gallery button:hover:after{content:'＋';color:white;background:#193e3477;position:absolute;inset:0;display:grid;place-items:center;font-size:30px}
+
 .reviews{background:#eae7dc}
 .quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .quote{background:#f9f7f1;padding:30px;display:flex;flex-direction:column;gap:15px}
@@ -104,7 +104,7 @@ h3{font-size:29px;letter-spacing:-.025em}
 .mapcard{background:var(--green);color:var(--cream);min-height:430px;display:grid;place-items:center;text-align:center;position:relative;overflow:hidden;padding:38px}
 .mapcard:before{content:'';position:absolute;inset:20px;border:1px solid #ffffff35}
 .mapcard div{position:relative}
-.mapcard svg{width:65px;height:65px;stroke:#d7c6a5;fill:none;stroke-width:1.4;margin-bottom:16px}
+
 .mapcard p{color:#d9ded2;margin:16px 0 25px}
 .mapcard .btn{background:#d7c6a5;color:var(--deep)}
 footer{background:var(--deep);color:#e4e6df;padding:47px 6% 20px}
@@ -115,7 +115,7 @@ footer p,footer a{font-size:13px}
 footer a:hover{text-decoration:underline}
 .footline{border-top:1px solid #ffffff22;max-width:1150px;margin:34px auto 0;padding-top:16px;font-size:11px;color:#c5cec2;display:flex;justify-content:space-between}
 .float{position:fixed;right:20px;bottom:20px;z-index:15;border-radius:50%;width:52px;height:52px;background:var(--green);color:white;border:1px solid #ffffff50;display:grid;place-items:center;box-shadow:0 3px 14px #0003}
-.float svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.8}
+
 .lightbox{position:fixed;inset:0;background:#081712eF;z-index:50;display:none;place-items:center;padding:30px}
 .lightbox.open{display:grid}
 .lightbox img{max-width:90vw;max-height:86vh;width:auto;height:auto;object-fit:contain}
@@ -292,3 +292,26 @@ a:focus-visible,button:focus-visible{outline:2px solid #aa905f;outline-offset:4p
 
 /* Galería fotográfica · edición 3 */
 .photo-note{margin-top:14px;color:var(--muted);font-size:11px;text-align:center;line-height:1.6}.gallery img{object-position:center 55%}.gallery img[src$="caracoles-nuevo.webp"]{object-position:center 45%}.specials img{object-position:center 50%}
+
+/* Google Material Symbols Outlined — same visual language throughout.
+   SVG fallbacks remain visible when the Google font is unavailable. */
+.g-icon{display:inline-flex;align-items:center;justify-content:center;flex:none;width:1em;height:1em;font-size:22px;line-height:1;letter-spacing:normal;vertical-align:middle;position:relative}
+.g-icon .material-symbols-outlined{display:none;font-family:'Material Symbols Outlined';font-weight:normal;font-style:normal;font-size:inherit;line-height:1;letter-spacing:normal;text-transform:none;white-space:nowrap;word-wrap:normal;direction:ltr;font-feature-settings:'liga';-webkit-font-smoothing:antialiased;font-variation-settings:'FILL' 0,'wght' 400,'GRAD' 0,'opsz' 24}
+.g-icon .icon-fallback{display:block;width:1em;height:1em;fill:currentColor;stroke:none;margin:0}
+.material-ready .g-icon .material-symbols-outlined{display:inline-block}
+.material-ready .g-icon .icon-fallback{display:none}
+.btn .g-icon{font-size:17px}
+.hero-controls button,.lightbox button{display:grid;place-items:center;padding:0}
+.hero-controls .g-icon{font-size:25px}
+.hamb .g-icon{font-size:28px}
+.hamb[aria-expanded=true] .g-icon{transform:none}
+.lightbox button{width:44px;height:44px}
+.lightbox .g-icon{font-size:30px}
+.float .g-icon{font-size:25px}
+.mapcard .map-icon{font-size:65px;color:#d7c6a5;margin-bottom:16px}
+.quote .star .g-icon{font-size:30px}
+.icon-heading{display:flex;align-items:center;gap:10px}
+.icon-heading .g-icon{font-size:22px;color:var(--gold)}
+.gallery button .gallery-icon{position:absolute;inset:0;width:100%;height:100%;background:#193e3477;color:white;font-size:32px;opacity:0;transition:opacity .25s;pointer-events:none}
+.gallery button:hover .gallery-icon,.gallery button:focus-visible .gallery-icon{opacity:1}
+@media(max-width:650px){.nav>.btn{gap:5px}.nav>.btn .g-icon{font-size:14px}.hero-controls .g-icon{font-size:22px}}

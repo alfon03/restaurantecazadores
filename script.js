@@ -44,3 +44,15 @@ if (!reducedMotion.matches && heroImage.animate) {
 }
 document.querySelectorAll('.tabs button').forEach(button=>button.setAttribute('aria-pressed',String(button.classList.contains('active'))));
 
+
+// Only switch from the offline SVGs once the Google font has loaded.
+if (document.fonts && document.fonts.load) {
+  document.fonts.load('24px "Material Symbols Outlined"', 'menu').then(faces => {
+    if (faces.length && faces.every(face => face.status === 'loaded')) document.documentElement.classList.add('material-ready');
+  }).catch(() => {});
+}
+// Keep the mobile menu control's accessible name in sync.
+const menuStateObserver = new MutationObserver(() => {
+  ham.setAttribute('aria-label', ham.getAttribute('aria-expanded') === 'true' ? 'Cerrar menú' : 'Abrir menú');
+});
+menuStateObserver.observe(ham, {attributes:true, attributeFilter:['aria-expanded']});
